@@ -1,0 +1,19 @@
+.video-item {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    transition: transform 0.2s ease;
+}
+
+.video-item:hover {
+    transform: scale(1.02);
+}
+
+.video-item h3 {
+    color: #1a73e8;
+    margin-bottom: 10px;
+}
+
+.video-item p {
+    margin-bottom: 8px;
+    color: #555;
+}
